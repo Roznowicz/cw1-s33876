@@ -1,0 +1,14 @@
+bin/
+obj/
+/packages/
+riderModule.iml
+/_ReSharper.Caches/
+target/
+*.class
+*.log
+*.war
+*.ear
+.idea/
+*.iml
+out/
+build/
